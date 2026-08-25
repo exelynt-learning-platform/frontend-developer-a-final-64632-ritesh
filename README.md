@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # frontend-developer-a-final-64632-ritesh
 Final Project Assignment - This repository contains the complete final project code and documentation.
 =======
@@ -30,4 +29,3 @@ APIs used
 
 - Countries: https://669b3f09276e45187d34eb4e.mockapi.io/api/v1/country
 - Employees: https://669b3f09276e45187d34eb4e.mockapi.io/api/v1/employee
->>>>>>> b4f01f1 (Initial commit: Employee Management App)
